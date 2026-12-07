@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAID SteelVine</title>
+<link rel="stylesheet" href="style.css">
+<script src="../base1/cockpit.js"></script>
+<script src="index.js" defer></script>
+</head>
+<body>
+<main>
+  <header>
+    <div><p class="eyebrow">STOCKAGE EXTERNE / USB</p><h1>RAID SteelVine</h1><p class="sub">Silicon Image SiI5744 · Consultation expérimentale</p></div>
+    <span class="tag">Lecture seule</span>
+  </header>
+  <section class="panel actions">
+    <h2>Interroger le contrôleur</h2>
+    <p>Le volume RAID doit être démonté et aucun autre programme ne doit accéder à ses disques pendant la lecture. Aucun rafraîchissement automatique.</p>
+    <label class="check"><input type="checkbox" id="confirm"> Je confirme que le RAID est démonté et inutilisé.</label>
+    <button id="read" disabled>Lire l’état du RAID</button>
+    <p id="message" role="status" aria-live="polite">En attente d’une lecture manuelle.</p>
+  </section>
+  <div id="results" hidden>
+    <section class="panel" aria-labelledby="summary-title">
+      <div class="section-head"><h2 id="summary-title">Dernier relevé</h2><span id="stamp" class="sub"></span></div>
+      <div class="status" id="status" role="status"></div>
+      <div class="metrics">
+        <div><span>Mode RAID</span><strong id="mode">—</strong></div>
+        <div><span>Capacité utile</span><strong id="capacity">—</strong></div>
+        <div><span>Membres en ligne</span><strong id="members">—</strong></div>
+      </div>
+      <p class="sub">Instantané, pas une surveillance continue ni une preuve d’intégrité.</p>
+    </section>
+    <section class="panel"><h2>Disques physiques</h2><div id="disks" class="disk-grid"></div></section>
+    <section class="panel"><h2>Contrôleur</h2><dl id="controller"></dl></section>
+    <section class="panel"><h2>Reconstruction / vérification</h2><div id="progress"></div></section>
+    <section class="panel"><details><summary>Détails techniques (JSON)</summary><pre id="raw"></pre></details></section>
+  </div>
+</main>
+</body>
+</html>

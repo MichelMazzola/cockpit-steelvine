@@ -1,0 +1,7 @@
+{
+  "version": "0.1.0",
+  "requires": {"cockpit": "195"},
+  "menu": {
+    "index": {"label": "RAID SteelVine", "path": "index.html", "order": 45}
+  }
+}

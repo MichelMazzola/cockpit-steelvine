@@ -1,0 +1,10 @@
+Package: cockpit-steelvine
+Version: 0.1.0
+Section: admin
+Priority: optional
+Architecture: all
+Depends: cockpit-system, python3
+Maintainer: SteelVine local project
+Description: Read-only SteelVine RAID status for Cockpit
+ Manual offline inspection of a Silicon Image SiI5744 USB RAID enclosure.
+ No scheduled tasks, no configuration changes or rebuild commands.
